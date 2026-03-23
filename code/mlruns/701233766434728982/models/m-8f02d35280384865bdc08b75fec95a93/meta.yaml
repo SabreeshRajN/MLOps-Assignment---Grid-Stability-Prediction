@@ -1,0 +1,10 @@
+artifact_location: file:///D:/My%20Projects/727823TUAM041_MLOps/code/mlruns/701233766434728982/models/m-8f02d35280384865bdc08b75fec95a93/artifacts
+creation_timestamp: 1774286430630
+experiment_id: '701233766434728982'
+last_updated_timestamp: 1774286459313
+model_id: m-8f02d35280384865bdc08b75fec95a93
+model_type: null
+name: model
+source_run_id: aa7274c0695c4491a2fbb63b1d3cd2df
+status: 2
+status_message: null

@@ -1,0 +1,19 @@
+# Data Science Essentials
+pandas==2.2.1
+numpy==1.26.4
+scikit-learn==1.4.1.post1
+matplotlib==3.8.3
+seaborn==0.13.2
+scipy==1.13.0
+
+# MLOps (Component A)
+mlflow==2.11.3
+
+# Azure ML (Component B)
+# Installing just the SDK v2 is faster and cleaner
+azure-ai-ml==1.15.0
+azure-identity==1.16.0
+
+# Notebook Support (Component C)
+ipykernel==6.29.4
+notebook==7.1.2

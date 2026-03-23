@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/My%20Projects/727823TUAM041_MLOps/code/mlruns/701233766434728982/6bb8eee5c48c4e57a17970f56131a8c9/artifacts
+end_time: 1774283831508
+entry_point_name: ''
+experiment_id: '701233766434728982'
+lifecycle_stage: active
+run_id: 6bb8eee5c48c4e57a17970f56131a8c9
+run_name: glamorous-shrew-608
+run_uuid: 6bb8eee5c48c4e57a17970f56131a8c9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774283825195
+status: 3
+tags: []
+user_id: sabre

@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/My%20Projects/727823TUAM041_MLOps/code/mlruns/701233766434728982/158918556ebd4ba99ec5b6f58f7007a2/artifacts
+end_time: 1774283877767
+entry_point_name: ''
+experiment_id: '701233766434728982'
+lifecycle_stage: active
+run_id: 158918556ebd4ba99ec5b6f58f7007a2
+run_name: wise-shrimp-354
+run_uuid: 158918556ebd4ba99ec5b6f58f7007a2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774283865484
+status: 3
+tags: []
+user_id: sabre

@@ -1,0 +1,17 @@
+===== SUBMISSION FORM =====
+Name              : Sabreesh Raj N
+Roll Number       : 727823TUAM041
+Department        : CSE (AIML)
+
+MLflow Experiment : SKCT_727823TUAM041_GridStability
+Best Run ID       : 8570942edb4d4765a6e13505af669949b287
+Best Metric       : F1-Score = 0.8576
+Best Model        : RandomForest
+
+Azure Run ID      : <FILL_FROM_AZURE_PORTAL>
+GitHub URL        : https://github.com/<your-username>/mlops-skct-727823TUAM041
+Total Commits     : <FILL — min 7 across 3 days>
+
+Dataset           : Electrical Grid Stability Simulated Data (UCI ID: 471)
+Problem Type      : Binary Classification
+===========================

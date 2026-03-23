@@ -1,0 +1,27 @@
+$schema: https://azuremlschemas.azureedge.net/latest/pipelineJob.schema.json
+type: pipeline
+display_name: pipeline_727823TUAM041
+experiment_name: SKCT_727823TUAM041_Grid_Pipeline
+
+jobs:
+  prep_data:
+    type: command
+    code: .
+    command: python data_prep.py
+    environment: azureml:AzureML-sklearn-1.0-ubuntu20.04-py38-cpu:1
+
+  train_model:
+    type: command
+    code: .
+    command: python train_pipeline.py
+    environment: azureml:AzureML-sklearn-1.0-ubuntu20.04-py38-cpu:1
+    inputs:
+      data: ${{parent.jobs.prep_data.outputs}}
+
+  evaluate_model:
+    type: command
+    code: .
+    command: python evaluate.py
+    environment: azureml:AzureML-sklearn-1.0-ubuntu20.04-py38-cpu:1
+    inputs:
+      model: ${{parent.jobs.train_model.outputs}}

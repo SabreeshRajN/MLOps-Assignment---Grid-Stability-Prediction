@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/My%20Projects/727823TUAM041_MLOps/code/mlruns/701233766434728982/2f1da7d5203b43fcb54858ab6f40f836/artifacts
+end_time: 1774286481814
+entry_point_name: ''
+experiment_id: '701233766434728982'
+lifecycle_stage: active
+run_id: 2f1da7d5203b43fcb54858ab6f40f836
+run_name: popular-hound-575
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774286469741
+status: 3
+tags: []
+user_id: sabre

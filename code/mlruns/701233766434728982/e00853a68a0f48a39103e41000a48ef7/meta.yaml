@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/My%20Projects/727823TUAM041_MLOps/code/mlruns/701233766434728982/e00853a68a0f48a39103e41000a48ef7/artifacts
+end_time: 1774283859029
+entry_point_name: ''
+experiment_id: '701233766434728982'
+lifecycle_stage: active
+run_id: e00853a68a0f48a39103e41000a48ef7
+run_name: resilient-auk-431
+run_uuid: e00853a68a0f48a39103e41000a48ef7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774283848002
+status: 3
+tags: []
+user_id: sabre

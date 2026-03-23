@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/My%20Projects/727823TUAM041_MLOps/code/mlruns/701233766434728982/8f90ac654aa04179a908486e7b1f01a2/artifacts
+end_time: 1774283825174
+entry_point_name: ''
+experiment_id: '701233766434728982'
+lifecycle_stage: active
+run_id: 8f90ac654aa04179a908486e7b1f01a2
+run_name: wistful-hog-329
+run_uuid: 8f90ac654aa04179a908486e7b1f01a2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774283816060
+status: 3
+tags: []
+user_id: sabre

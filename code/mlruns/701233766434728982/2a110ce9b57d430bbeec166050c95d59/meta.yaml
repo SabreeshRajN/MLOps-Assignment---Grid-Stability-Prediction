@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/My%20Projects/727823TUAM041_MLOps/code/mlruns/701233766434728982/2a110ce9b57d430bbeec166050c95d59/artifacts
+end_time: 1774286558973
+entry_point_name: ''
+experiment_id: '701233766434728982'
+lifecycle_stage: active
+run_id: 2a110ce9b57d430bbeec166050c95d59
+run_name: resilient-loon-855
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774286548857
+status: 3
+tags: []
+user_id: sabre
